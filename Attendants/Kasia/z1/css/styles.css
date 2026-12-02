@@ -1,0 +1,52 @@
+.main-content,
+#main-content {
+  text-align: center;
+}
+
+#main-content h1 {
+  text-decoration: underline;
+  text-decoration-color: red;
+}
+
+.horizontal-nav {
+  display: flex;
+  background-color: #f2f2f2;
+  gap: 20px;
+  justify-content: center;
+}
+
+.horizontal-nav a {
+  text-decoration: none;
+  color: #333;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+.info-column {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.management {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 300px));
+  justify-content: center;
+  gap: 24px;
+}
+
+.management figure {
+  margin: 0;
+  text-align: center;
+}
+
+.management img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
